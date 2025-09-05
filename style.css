@@ -1,4 +1,10 @@
+<<<<<<< HEAD
 button {
     width: 150px;
     background-color: #00CCEE;
+=======
+p {
+    background-color: red;
+    color: black;
+>>>>>>> ac0d10c (Add Initial File)
 }
